@@ -28,8 +28,8 @@ body:
     attributes:
       label: "Parent"
       description: >
-        Parent Feature or Phase (`infusal/roadmap#nn`).
-      placeholder: "infusal/roadmap#nn"
+        Parent Feature or Phase (`amfeltlabs/roadmap#nn`).
+      placeholder: "amfeltlabs/roadmap#nn"
     validations:
       required: true
   - type: textarea
