@@ -33,6 +33,6 @@ jobs:
 
       # The script invokes .commitlint/hooks/commit-msg directly, so it needs no
       # core.hooksPath and no Go toolchain -- this variant asserts the commit-msg
-      # hook only. See infusal/go-template#33.
+      # hook only. See amfeltlabs/go-template#33.
       - name: Run verify-hooks.sh
         run: ./hack/verify-hooks.sh
