@@ -28,7 +28,7 @@ body:
     attributes:
       label: "Parent"
       description: >
-        Parent Story (`#nn` in this repo, or `infusal/<repo>#nn`).
+        Parent Story (`#nn` in this repo, or `amfeltlabs/<repo>#nn`).
       placeholder: "#nn"
     validations:
       required: true
