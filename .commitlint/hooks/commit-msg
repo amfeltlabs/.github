@@ -7,7 +7,7 @@
 # footer -- index out of range [-1] in conventionalcommit/parser@v0.8.0 -- which
 # made a breaking-change commit impossible to write anywhere in the fleet. Its
 # parser is the latest release and upstream has been dormant since 2026-02, so
-# there is nothing to upgrade to. See infusal/github-actions#131 and #134.
+# there is nothing to upgrade to. See amfeltlabs/github-actions#131 and #134.
 #
 # Linting with the same family that computes the version (semantic-release is
 # Node) also removes the drift class that caused #131: the Go linter accepted
